@@ -1,0 +1,161 @@
+{
+ "internal_test_set (large, labels from the same automatic labeler as training)": {
+  "images": 800,
+  "mean_AUROC": 0.7491,
+  "mean_F1": 0.4504,
+  "per_finding": {
+   "Enlarged Cardiomediastinum": {
+    "AUROC": 0.595,
+    "AUPRC": 0.102,
+    "precision": 0.1,
+    "recall": 0.077,
+    "F1": 0.087,
+    "positive_images": 39
+   },
+   "Cardiomegaly": {
+    "AUROC": 0.872,
+    "AUPRC": 0.6,
+    "precision": 0.472,
+    "recall": 0.594,
+    "F1": 0.526,
+    "positive_images": 101
+   },
+   "Lung Opacity": {
+    "AUROC": 0.693,
+    "AUPRC": 0.657,
+    "precision": 0.57,
+    "recall": 0.91,
+    "F1": 0.701,
+    "positive_images": 401
+   },
+   "Edema": {
+    "AUROC": 0.802,
+    "AUPRC": 0.589,
+    "precision": 0.512,
+    "recall": 0.729,
+    "F1": 0.601,
+    "positive_images": 210
+   },
+   "Consolidation": {
+    "AUROC": 0.764,
+    "AUPRC": 0.185,
+    "precision": 0.184,
+    "recall": 0.5,
+    "F1": 0.269,
+    "positive_images": 54
+   },
+   "Atelectasis": {
+    "AUROC": 0.658,
+    "AUPRC": 0.301,
+    "precision": 0.287,
+    "recall": 0.339,
+    "F1": 0.31,
+    "positive_images": 127
+   },
+   "Pneumothorax": {
+    "AUROC": 0.773,
+    "AUPRC": 0.338,
+    "precision": 0.42,
+    "recall": 0.313,
+    "F1": 0.359,
+    "positive_images": 67
+   },
+   "Pleural Effusion": {
+    "AUROC": 0.836,
+    "AUPRC": 0.793,
+    "precision": 0.722,
+    "recall": 0.779,
+    "F1": 0.749,
+    "positive_images": 330
+   }
+  }
+ },
+ "valid.csv (radiologist labels, small - findings with few positives are unreliable)": {
+  "images": 202,
+  "mean_AUROC": 0.8134,
+  "mean_F1": 0.4961,
+  "per_finding": {
+   "Enlarged Cardiomediastinum": {
+    "AUROC": 0.709,
+    "AUPRC": 0.757,
+    "precision": 1.0,
+    "recall": 0.029,
+    "F1": 0.056,
+    "positive_images": 105
+   },
+   "Cardiomegaly": {
+    "AUROC": 0.826,
+    "AUPRC": 0.745,
+    "precision": 0.889,
+    "recall": 0.364,
+    "F1": 0.516,
+    "positive_images": 66
+   },
+   "Lung Opacity": {
+    "AUROC": 0.847,
+    "AUPRC": 0.88,
+    "precision": 0.72,
+    "recall": 0.923,
+    "F1": 0.809,
+    "positive_images": 117
+   },
+   "Edema": {
+    "AUROC": 0.898,
+    "AUPRC": 0.762,
+    "precision": 0.574,
+    "recall": 0.833,
+    "F1": 0.68,
+    "positive_images": 42
+   },
+   "Consolidation": {
+    "AUROC": 0.897,
+    "AUPRC": 0.614,
+    "precision": 0.593,
+    "recall": 0.5,
+    "F1": 0.542,
+    "positive_images": 32
+   },
+   "Atelectasis": {
+    "AUROC": 0.722,
+    "AUPRC": 0.589,
+    "precision": 0.611,
+    "recall": 0.44,
+    "F1": 0.512,
+    "positive_images": 75
+   },
+   "Pneumothorax": {
+    "AUROC": 0.704,
+    "AUPRC": 0.084,
+    "precision": 0.1,
+    "recall": 0.143,
+    "F1": 0.118,
+    "positive_images": 7
+   },
+   "Pleural Effusion": {
+    "AUROC": 0.904,
+    "AUPRC": 0.863,
+    "precision": 0.71,
+    "recall": 0.766,
+    "F1": 0.737,
+    "positive_images": 64
+   }
+  }
+ },
+ "training": {
+  "images": 5057,
+  "epochs_run": 10,
+  "best_epoch": 7,
+  "minutes": 121.4
+ },
+ "note": "Thresholds were chosen on a separate tuning split. Probabilities are corrected back to the natural prevalence.",
+ "gradcam_check": {
+  "Enlarged Cardiomediastinum": "reliable",
+  "Cardiomegaly": "reliable",
+  "Lung Opacity": "reliable",
+  "Edema": "reliable",
+  "Consolidation": "reliable",
+  "Atelectasis": "reliable",
+  "Pneumothorax": "reliable",
+  "Pleural Effusion": "reliable"
+ }
+}

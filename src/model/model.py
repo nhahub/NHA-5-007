@@ -214,4 +214,3 @@ def check_input(model, image, meta, device=None):
     device = device or next(model.parameters()).device
     ok = bool(is_xray_like(guard_scores(extract_features(model, _tensor(image, meta, device)), guard), guard)[0])
     return {"ok": ok, "reason": None if ok else "features"}
-
